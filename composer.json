@@ -1,0 +1,4 @@
+{
+  "name": "cloudployhq/matrix-php-dockerfile",
+  "require": { "php": ">=8.2" }
+}
